@@ -6,7 +6,7 @@ const { QUERY } = require('../db/query.js');
 
 function READ_EXCEL(){
     let options = {
-        filename: 'U_PLANTILLA_CERTIFICADO_QR2',
+        filename: 'U_PLANTILLA_CERTIFICADO_QR49-50-CORREGIDO',
         iniciarFila: 0,
         hoja1: true,
     }
