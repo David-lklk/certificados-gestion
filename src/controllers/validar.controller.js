@@ -4,6 +4,10 @@
 -------- ✅✅ DNI-CODIGO_VERIFICACION.PDF ✅✅ --------
 DE OTRO MODO NO HARÁ MATCH Y DDEVOLVERA UN TIPO DE ERROR
 ---------------------------------------------------------
+✅ LA FECHA CON LA QUE SE BUSCA LOS CERTIFICADOS ES EN BASE A LA
+FECHA DE CARGA DEL EVENTO EN LA BD
+---------------------------------------------------------
+
 */
 const { getConnection } = require('../db/conexion.js');
 const path = require('path')
@@ -18,11 +22,12 @@ function obtenerNombreMes(numeroMes) {
     return meses[numeroMes - 1];
 }
 async function ValidarCertificadoPDF(req, res=Response){
-    const { codigo} = req.body
+    const { codigo} = req.body;
     if(!codigo){
         return res.status(400).json({msg: 'Debe enviar los datos de código de verificación.'})
     }
     try {
+        // console.log(await getConnection());
         const pool = (await getConnection()).pool;
         const result = await pool.request()
             .input('codigo_hash', codigo)

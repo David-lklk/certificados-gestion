@@ -22,7 +22,8 @@ const QUERY = {
     sp_getArea: "general.USP_GET_AREA_ID",
     sp_getParticipacion: "Certificados.USP_CERT_GET_VALIDAR_PARTICIPACION",
     sp_validarCertificado: "Certificados.USP_CERT_GET_VALIDAR_CERTIFICADO",
-    sp_getDatallePersona: "Certificados.USP_CERT_GET_DETALLE_PERSONA"
+    sp_getDatallePersona: "Certificados.USP_CERT_GET_DETALLE_PERSONA",
+    sp_crearLogEmail: "Certificados.USP_CERT_INS_LOG_CERTIFICADO"
 }
 module.exports = {QUERY}
 

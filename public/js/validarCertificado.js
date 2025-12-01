@@ -18,6 +18,7 @@ async function validarCertificado(codigo){
         });
         if(!response.ok) {
             const res = await response.json();
+            console.log(res);
             console.error(res.msg);
             return {status: false, msg: 'No se encontró un certificado para este código de verificación', src: null}
         }

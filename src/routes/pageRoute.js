@@ -18,11 +18,11 @@ router.get('/', (req, res)=>{
 //     res.status(200).render('mantenimiento');
 //     // res.status(200).render('certificadoAlumno', page);
 // });
-// router.get('/login', (req, res)=>{
-//     console.log(req.body);
-//     console.log('/login');
-//     res.status(200).render('login');
-// });
+router.get('/login', (req, res)=>{
+    console.log(req.body);
+    console.log('/login');
+    res.status(200).render('login');
+});
 // router.post('/login', (req, res)=>{
 //     const data = req.body
 //     const {username, password} = req.body
